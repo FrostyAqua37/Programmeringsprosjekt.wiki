@@ -2,15 +2,15 @@ Wiki for 202 - Nøsted Prosjekt
 
 **Tester for ServiceOrderController:**
 
-- Edit_Post_UpdatesServiceOrderAndRedirects
+- Edit_Post_UpdatesServiceOrderAndRedirects:
 Hensikten med denne testen er å sjekke om redigeringsfunksjonen i applikasjonen fungerer som den skal, siden vi har hatt problemer med denne. Den skal oppdatere en serviceordre og omdirigere brukeren til index. Testen gir det forventete resultatet. 
 
 **Tester for ChecklistController:**
 
-- SaveNewChecklist_SavesDataAndRedirects
+- SaveNewChecklist_SavesDataAndRedirects:
 Hensikten med denne testen er å sjekke om sjekklisten blir lagret på riktig måte og om bruker blir omdirgiert til index, vi har problemer med at lagringen av sjekkliste ikke skjer på riktig måte. Testen gir det forventete resultatet. 
 
-- CreateChecklist_ReturnsView
+- CreateChecklist_ReturnsView:
 Hensikten med denne testen er å sjekke om opprettelse av sjekklisten returnerer et view, vi har som sagt problemer angående sjekklisten så muligens dette gir svar. Testen gir det forventete resultatet. 
 
 **Bruksanvisning**
