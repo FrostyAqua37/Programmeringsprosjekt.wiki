@@ -1,4 +1,4 @@
-Wiki for 202 - Nøsted Prosjekt
+Wiki for IS202 - Nøsted Prosjekt
 
 **Tester for ServiceOrderController:**
 
